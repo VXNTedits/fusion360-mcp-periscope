@@ -1,0 +1,12 @@
+{
+    "autodeskProduct": "Fusion",
+    "type": "addin",
+    "author": "Leonard Kumar",
+    "description": {
+        "": "PERISCOPE - read-only live-session bridge. Exposes the open design's assembly tree, joints, rigid groups, assembly constraints, timeline health, parameters and selection over loopback HTTP for an MCP client. Read-only: it cannot modify your design."
+    },
+    "version": "1.1.0",
+    "runOnStartup": true,
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}

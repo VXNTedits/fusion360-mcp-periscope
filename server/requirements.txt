@@ -1,0 +1,8 @@
+# PERISCOPE MCP server dependencies.
+#
+# Pinned below 2.0: the SDK's own README states the v1.x line is "the only
+# stable release line and remains recommended for production", and that a <2
+# upper bound should be added before v2 stable lands. v2 renames the server
+# class (FastMCP -> MCPServer) and moves transport kwargs, so an unpinned
+# install would silently break this server on release day.
+mcp>=1.27,<2

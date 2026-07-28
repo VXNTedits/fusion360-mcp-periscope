@@ -1,0 +1,22 @@
+# PERISCOPE
+.obsidian/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+build/
+dist/
+
+# Never commit secrets or captured design data
+*.secret
+token
+periscope_token*
+config.json
+dumps/
+*.png
+!docs/img/*.png
+periscope_dump*.json
+logs/
+*.log

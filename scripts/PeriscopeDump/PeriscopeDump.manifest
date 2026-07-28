@@ -1,0 +1,12 @@
+{
+    "autodeskProduct": "Fusion",
+    "type": "script",
+    "id": "periscope-phase0-dump",
+    "author": "Leonard Kumar",
+    "description": {
+        "": "PERISCOPE Phase 0 dump - writes the open design's full read-only state to periscope_dump.json plus a viewport PNG and an API-surface probe report. Read-only."
+    },
+    "version": "1.0.0",
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}
